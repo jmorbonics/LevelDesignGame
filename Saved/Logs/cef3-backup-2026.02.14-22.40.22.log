@@ -1,0 +1,6 @@
+[5588:15436:0214/162749.929:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[5588:3680:0214/162750.010:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[5588:15436:0214/162750.022:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5588:15436:0214/162755.498:WARNING:external_registry_loader_win.cc(232)] Error observing HKLM: 5
+[17940:6556:0214/162935.992:WARNING:video_capture_oracle.cc(280)] Very old capture being ignored: frame #10
+[5588:15436:0214/164022.544:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
